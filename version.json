@@ -1,8 +1,8 @@
 {
-    "version":  "1.8.0",
-    "buildNumber":  26,
-    "apkDownloadUrl":  "https://github.com/raghebmostafa99-eng/my-life-releases/releases/latest/download/app-release.apk",
-    "sha256Checksum":  "530e261e671f163eb9edd90a4ef233d9d37ca3a5d80f0e30291af2682af1b0bc",
-    "releaseNotesAr":  "تحديث الأمان والاستقرار v1.8.0: تأمين شامل للتطبيق ونقل خدمات الذكاء الاصطناعي وتفعيل الأكواد إلى خادم آمن بدون أسرار داخل التطبيق، ترقية تشفير النسخ الاحتياطي التلقائي إلى MYLIFE03 مع دعم استعادة النسخ القديمة MYLIFE02 بالكامل، وتعزيز حماية قفل التطبيق (PBKDF2) وحماية لقطات الشاشة (مع خيار التحكم من إعدادات الأمان) وتقوية استقرار المنبهات.",
-    "publishedAtUtc":  "2026-11-29T23:09:11Z"
+    "version": "1.9.0",
+    "buildNumber": 27,
+    "apkDownloadUrl": "https://github.com/raghebmostafa99-eng/my-life-releases/releases/latest/download/app-release.apk",
+    "sha256Checksum": "ad7e7b1e54644df79b86a0a51f0911ebb303bea0e5047d48f932c2a256097f5c",
+    "releaseNotesAr": "تحديث v1.9.0: مركز التذكيرات المصنّف (7 تصنيفات) مع فلاتر الحالة والتصنيف والنطاق الزمني وترتيب مرن (Schema 17 مع توافق كامل لاستعادة النسخ الاحتياطية السابقة)، زر نسخ بنقرة واحدة مع معالجة النصوص المختلطة عربي/إنجليزي بدون رموز خفية، وتحسينات لوحة المالك وتشفير أكواد التفعيل.",
+    "publishedAtUtc": "2026-11-30T19:52:00Z"
 }
